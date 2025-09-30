@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mondrian Project</title>
+    <style>
+      /*
+      Write your CSS here
+      Gap Colour: #000
+      White: #F0F1EC
+      Red: #E72F24
+      Black: #232629
+      Blue: #004592
+      Yellow: #F9D01E
+
+      For dimensions, see dimensions.png image.
+      HINT: Remember you can't change the properties of grid lines.
+      But grid lines are transparent!
+      */
+
+      .main-con {
+        width: 100;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .painting-container {
+        display: grid;
+        grid-template: 414px 325px / 320px 419px;
+        gap: 9px;
+        background-color: #000;
+      }
+
+      .painting-container > * {
+        background-color: #f0f1ec;
+      }
+
+      .first-quadrant {
+        background-color: #e72f24;
+      }
+
+      .third-quadrant {
+        display: grid;
+        grid-template: 296px 20px / 320px;
+        gap: 9px;
+        background-color: #000;
+      }
+
+      .third-quadrant > * {
+        background-color: #f0f1ec;
+      }
+
+      .fourth-quadrant {
+        display: grid;
+        grid-template: 325px / 360px 50px;
+        gap: 9px;
+        background-color: #000;
+      }
+
+      .fourth-quadrant > * {
+        background-color: #f0f1ec;
+      }
+
+      .fourth-quadrant-1 {
+        display: grid;
+        grid-template: 296px 20px / 198px 153px;
+        gap: 9px;
+        background-color: #000;
+      }
+
+      .fourth-quadrant-1 > * {
+        background-color: #f0f1ec;
+      }
+
+      .major-4 {
+        grid-column: span 2;
+        /* grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 1;
+        grid-row-end: 2; */
+      }
+
+      .yellow {
+        background-color: #f9d01e;
+      }
+
+      .gray {
+        background-color: rgb(47, 44, 44);
+      }
+
+      .fourth-quadrant-2 {
+        display: grid;
+        grid-template: 130px 184px / 50px;
+        gap: 11px;
+        background-color: #000;
+      }
+
+      .fourth-quadrant-2 > * {
+        background-color: #f0f1ec;
+      }
+
+      .blue {
+        background-color: #004592;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Write your HTML here -->
+
+    <div class="main-con">
+      <div class="painting-container">
+        <div class="first-quadrant"></div>
+        <div class="second-quadrant"></div>
+        <div class="third-quadrant">
+          <div></div>
+          <div></div>
+        </div>
+        <div class="fourth-quadrant">
+          <div class="fourth-quadrant-1">
+            <div class="major-4"></div>
+            <div class="yellow"></div>
+            <div class="gray"></div>
+          </div>
+          <div class="fourth-quadrant-2">
+            <div class="blue"></div>
+            <div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
